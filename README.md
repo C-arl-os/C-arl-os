@@ -8,7 +8,7 @@
 - 🎓 7th semester · Ingeniería en Sistemas · Facultad de Ingeniería · USAC
 - 📫 Reach me at: **sancircarlos113@gmail.com**
 - ⚡ Fun fact: **I run Ubuntu from an external SSD**
-
+- 🎵 TikTok: **[@carlossancir8](https://www.tiktok.com/@carlossancir8)**
 <br>
 
 <h3 align="center">Connect with me:</h3>
