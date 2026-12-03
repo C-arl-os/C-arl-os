@@ -59,10 +59,28 @@
 
 <br>
 
+<h3 align="center">GitHub Statistics</h3>
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=C-arl-os&show_icons=true&theme=react&count_private=true&hide_border=true" alt="Carlos' GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=C-arl-os&theme=react&layout=compact&hide_border=true" alt="Top Languages" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=C-arl-os&show_icons=true&theme=react&hide_border=true&include_all_commits=true"
+    alt="Carlos' GitHub Stats"
+    height="180"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=C-arl-os&theme=react&layout=compact&hide_border=true&langs_count=8"
+    alt="Top Languages"
+    height="180"
+  />
 </p>
+
+<p align="center">
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=C-arl-os&theme=react&hide_border=true"
+    alt="GitHub Streak Stats"
+  />
+</p>
+
 
 ---
 
